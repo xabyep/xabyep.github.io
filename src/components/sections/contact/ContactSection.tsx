@@ -75,13 +75,13 @@ export default function ContactSection() {
             <div className="glass-card p-6">
               <div className="flex flex-wrap items-center gap-3 mb-6">
                 <Button variant="outline" size="sm" asChild>
-                  <a href="https://github.com/fdiazizq" target="_blank" rel="noopener noreferrer">
+                  <a href="https://github.com/xabyep" target="_blank" rel="noopener noreferrer">
                     <GitHubIcon />
                     GitHub
                   </a>
                 </Button>
                 <Button variant="outline" size="sm" asChild>
-                  <a href="https://linkedin.com/in/fdiazizq" target="_blank" rel="noopener noreferrer">
+                  <a href="https://linkedin.com/in/fjdiazizq" target="_blank" rel="noopener noreferrer">
                     <LinkedInIcon />
                     LinkedIn
                   </a>

@@ -76,10 +76,10 @@ export default function HeroSection() {
 
           {/* Social Icons */}
           <div className="animate-slide-up opacity-0 flex items-center gap-4" style={{ animationDelay: '0.7s' }}>
-            <a href="https://github.com/fdiazizq" target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-white transition-colors" aria-label="GitHub">
+            <a href="https://github.com/xabyep" target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-white transition-colors" aria-label="GitHub">
               <GitHubIcon />
             </a>
-            <a href="https://linkedin.com/in/fdiazizq" target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-white transition-colors" aria-label="LinkedIn">
+            <a href="https://linkedin.com/in/fjdiazizq" target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-white transition-colors" aria-label="LinkedIn">
               <LinkedInIcon />
             </a>
             <a href="mailto:fdiazizq@gmail.com" className="text-gray-400 hover:text-white transition-colors" aria-label="Email">
