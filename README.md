@@ -33,7 +33,6 @@ A modern, bilingual portfolio website built with **React 19**, **TypeScript**, *
 | **UI Components** | [Radix UI](https://www.radix-ui.com/) primitives + [class-variance-authority](https://cva.style/) |
 | **Icons** | [Lucide React](https://lucide.dev/icons/) |
 | **i18n** | [i18next](https://www.i18next.com/) + [react-i18next](https://react.i18next.com/) |
-| **Quality** | [ESLint](https://eslint.org/) with TypeScript, React Hooks & React Refresh rules |
 | **Optimisation** | React Compiler (auto-memoization via `babel-plugin-react-compiler`) |
 
 ## 📁 Project Structure
@@ -84,18 +83,6 @@ The portfolio supports **English** (default) and **Spanish**.
 - Translations are in `src/i18n/en.json` and `src/i18n/es.json`.
 - Language is auto-detected from `localStorage` → browser language.
 - Toggle manually via the footer switcher.
-
-## 🎨 Design System
-
-Built with a custom Tailwind CSS v4 theme defined in `index.css`:
-
-| Token | Value |
-|-------|-------|
-| `brand-*` | Purple scale (`#8b5cf6` base) |
-| Accent | Amber (`#f59e0b`) |
-| Font | Inter (sans), JetBrains Mono (mono) |
-| Card style | Glassmorphism (`bg-gray-900/60 backdrop-blur-md`) |
-| Animations | `fade-in`, `slide-up`, `drift`, `float`, `glow-pulse` |
 
 ## 📄 License
 
