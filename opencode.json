@@ -1,0 +1,30 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "default_agent": "team-manager",
+  "agent": {
+    "team-manager": {
+      "description": "Team Manager que orquesta al equipo de frontend (designer, coder, quality)"
+    },
+    "designer": {
+      "description": "Diseñador UI especializado en shadcn/ui",
+      "permission": {
+        "edit": "allow",
+        "bash": "allow"
+      }
+    },
+    "coder": {
+      "description": "Codificador frontend React/TypeScript",
+      "permission": {
+        "edit": "allow",
+        "bash": "allow"
+      }
+    },
+    "quality": {
+      "description": "Ingeniero de calidad: tests, linting, typecheck",
+      "permission": {
+        "edit": "allow",
+        "bash": "allow"
+      }
+    }
+  }
+}

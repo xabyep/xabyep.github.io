@@ -1,0 +1,133 @@
+{
+  "nav": {
+    "about": "Sobre mí",
+    "story": "Mi Historia",
+    "skills": "Habilidades",
+    "experience": "Experiencia",
+    "contact": "Contacto"
+  },
+  "hero": {
+    "greeting": "Hola, soy",
+    "title": "Senior Full Stack Engineer",
+    "subtitle": "De medir el terreno a orquestar código",
+    "cta_story": "Descubre Mi Historia",
+    "cta_contact": "Contáctame"
+  },
+  "story": {
+    "title": "Mi Trayectoria",
+    "subtitle": "Un camino no lineal que forjó al ingeniero que soy hoy",
+    "phases": {
+      "surveyor": {
+        "title": "Ingeniero en Geomática y Topografía",
+        "period": "2011 - 2015",
+        "description": "Me gradué en Ingeniería en Geomática y Topografía. Trabajé en topografía y como becario de investigación en AEMET (Agencia Estatal de Meteorología), verificando predicciones climáticas. También me gradué como Técnico Superior de PRL.",
+        "lesson": "Precisión, análisis de datos y rigor"
+      },
+      "musician": {
+        "title": "Músico Profesional y Profesor",
+        "period": "2007 - Presente",
+        "description": "Trompetista profesional desde 2007. Titulo Profesional de Música (Trompeta) por el Conservatorio de Almendralejo. Participé en: Banda Municipal de Almendralejo, Orquesta Dirección Sur y BAFEX. Participé en la grabación del disco 'Mi Rock & Tus Besos' con Amadablan. Profesor de Lenguaje Musical, Trompeta y Piano en el Ayuntamiento de Almendralejo (2015-2016).",
+        "lesson": "Disciplina, creatividad y comunicación"
+      },
+      "developer": {
+        "title": "Ingeniero Full Stack",
+        "period": "2017 - Presente",
+        "description": "Empecé en Ibermática y crecí hasta roles Senior en Indra (Telefónica), Plexus (Inditex) e IriusRisk (Ciberseguridad). Desarrollé microservicios escalables, optimicé la experiencia de usuario, implementé complejos sistemas de permisos RBAC y ahora potencio el desarrollo con IA.",
+        "lesson": "Arquitectura, liderazgo y aprendizaje continuo"
+      }
+    },
+    "achievements": {
+      "title": "Logros Académicos",
+      "items": [
+        "Matrícula de Honor en el Proyecto Fin de Carrera: 'Levantamiento del abrigo de pinturas rupestres de La Calderita' (2012)",
+        "Nota 10 con propuesta de MH en el TFM: 'Análisis estadístico en PRL mediante SPSS' (2015)"
+      ]
+    },
+    "bridge": "De hacer planos de pinturas rupestres a orquestar microservicios — pasando por la música. Tres mundos, un hilo: la pasión por construir con precisión, creatividad y propósito.",
+    "gallery": {
+      "cave1": "Medición topográfica",
+      "developer": "Desarrollo de software",
+      "cave2": "Cuevas rupestres"
+    }
+  },
+  "skills": {
+    "title": "Habilidades y Tecnologías",
+    "subtitle": "Experiencia full stack en todo el ciclo de desarrollo",
+    "categories": {
+      "languages": "Lenguajes y Frameworks",
+      "architecture": "Arquitectura y Patrones",
+      "databases": "Bases de Datos",
+      "devops": "DevOps y Cloud",
+      "testing": "Testing",
+      "ai": "Desarrollo Aumentado con IA",
+      "methodologies": "Metodologías",
+      "devTools": "Herramientas de Desarrollo",
+      "geoTools": "Herramientas Geo/Topografía"
+    }
+  },
+  "experience": {
+    "title": "Experiencia Profesional",
+    "subtitle": "Más de 7 años ofreciendo soluciones escalables en diversas industrias",
+    "jobs": {
+      "iriusrisk": {
+        "company": "IRIUSRISK",
+        "role": "Senior Full Stack Engineer",
+        "period": "Dic 2022 - May 2026",
+        "description": "Empresa de ciberseguridad. Desarrollé componentes de React, desarrollé una API REST, construí un sistema de permisos RBAC jerárquico e introduje flujos de trabajo asistidos por IA.",
+        "highlights": [
+          "Migré el frontend de Vaadin a React, eliminando una dependencia crítica de proveedor y ahorrando costes de soporte",
+          "Rediseñé APIs REST para una arquitectura completamente basada en API, reduciendo ciclos de desarrollo de frontend en más del 50%",
+          "Trabajé en backend con Java 17 y Spring Boot, mejorando tiempos de respuesta 10x más rápidos y 5x menos bugs por release",
+          "Desarrollé un sistema de permisos RBAC jerárquico con herencia para control de acceso fino en estructuras organizacionales complejas",
+          "Introduje flujos de trabajo asistidos por IA usando GitHub Copilot, skills de IA personalizados y MCP, estandarizando patrones en el equipo",
+          "Desarrollé funcionalidades React en colaboración con los equipos de Producto y UX, traduciendo requisitos de negocio en soluciones técnicas"
+        ]
+      },
+      "plexus": {
+        "company": "PLEXUS (Inditex)",
+        "role": "Senior Backend Developer",
+        "period": "Jul 2021 - Dic 2022",
+        "description": "E-commerce. Dessarrollé un microservicio crítico de checkout reemplazando un monolito legacy, manejando miles de usuarios concurrentes en picos de ventas.",
+        "highlights": [
+          "Construí microservicio crítico de checkout reemplazando un monolito legacy, usando Java 11 reactivo y Kafka para alta disponibilidad",
+          "Aseguré alta disponibilidad para miles de usuarios concurrentes en picos de ventas",
+          "Integré proveedores de logística para apoyar la expansión internacional en aproximadamente 10 nuevos mercados"
+        ]
+      },
+      "indra": {
+        "company": "INDRA (Telefónica)",
+        "role": "Senior Software Developer",
+        "period": "Mar 2018 - Jun 2021",
+        "description": "Telco. Desarrollé microservicios Java en un ecosistema de ~20 servicios orquestados por BPM.",
+        "highlights": [
+          "Desarrollé y mantuve sistemas de telecomunicaciones complejos dentro del proyecto TELCO 3.0, gestionando la coordinación de releases entre múltiples equipos",
+          "Construí y orquesté procesos de negocio usando Oracle BPM y BPEL, integrándolos con servicios backend de Java y Spring",
+          "Optimicé un pipeline de procesamiento de archivos CSV, reduciendo el tiempo de ejecución de horas/días a minutos",
+          "Construí interfaces frontend con Angular y JavaScript, asegurando una integración fluida con los servicios backend"
+        ]
+      },
+      "ibermatica": {
+        "company": "IBERMATICA",
+        "role": "Software Developer",
+        "period": "Jun 2017 - Mar 2018",
+        "description": "Sector público. Desarrollo full-stack con Java, .NET y JavaScript para soluciones BPM empresariales.",
+        "highlights": [
+          "Desarrollé y modelé procesos de negocio para el proyecto INECO usando Bonita BPM",
+          "Implementé APIs REST y lógica backend usando Java, Groovy y JavaScript",
+          "Entrega full-stack con .NET, C#, SQL Server e interfaces responsivas con Bootstrap y jQuery"
+        ]
+      }
+    }
+  },
+  "contact": {
+    "title": "Conectemos",
+    "subtitle": "Siempre estoy abierto a nuevas oportunidades, colaboraciones o simplemente una buena charla.",
+    "email": "fdiazizq@gmail.com",
+    "location": "Almendralejo, Badajoz, España",
+    "cta": "Descargar CV"
+  },
+  "footer": {
+    "copyright": "© 2026 Francisco Javier Díaz Izquierdo. Hecho con React & Tailwind.",
+    "language_switch": "English"
+  }
+}
