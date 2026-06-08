@@ -1,0 +1,133 @@
+{
+  "nav": {
+    "about": "About",
+    "story": "My Story",
+    "skills": "Skills",
+    "experience": "Experience",
+    "contact": "Contact"
+  },
+  "hero": {
+    "greeting": "Hi, I'm",
+    "title": "Senior Full Stack Engineer",
+    "subtitle": "From surveying land to orchestrating code",
+    "cta_story": "Explore My Story",
+    "cta_contact": "Get In Touch"
+  },
+  "story": {
+    "title": "My Journey",
+    "subtitle": "A non-linear path that shaped the engineer I am today",
+    "phases": {
+      "surveyor": {
+        "title": "Land Surveyor & Geomatics Engineer",
+        "period": "2011 - 2015",
+        "description": "Graduated in Geomatics & Surveying Engineering. Worked as a surveyor and later as a research intern at AEMET (State Meteorology Agency), verifying seasonal climate predictions. Also qualified as an Occupational Health & Safety Technician.",
+        "lesson": "Precision, data analysis, and rigor"
+      },
+      "musician": {
+        "title": "Professional Musician & Teacher",
+        "period": "2007 - Present",
+        "description": "Professional Trumpet player since 2007. Holds a Professional Degree in Music (Trumpet). I played in: Almendralejo Municipal Band, Orquesta Dirección Sur and BAFEX (Extremadura Federal Band). Recorded the album 'Mi Rock & Tus Besos' with Amadablan. Taught Music Theory, Trumpet, and Piano at Almendralejo City Hall (2015-2016).",
+        "lesson": "Discipline, creativity, and communication"
+      },
+      "developer": {
+        "title": "Full Stack Engineer",
+        "period": "2017 - Present",
+        "description": "Began my software journey at Ibermática, moving from Junior to Senior roles across Indra (Telefónica), Plexus (Inditex), and IriusRisk (Cybersecurity). Built scalable microservices, enhanced user experience, structured complex RBAC permissions, and now leveraging AI to accelerate development.",
+        "lesson": "Architecture, leadership, and constant learning"
+      }
+    },
+    "achievements": {
+      "title": "Academic Achievements",
+      "items": [
+        "Honors in Final Degree Project: 'Survey of the La Calderita cave paintings' (2012)",
+        "Score of 10 with Honors nomination in Master's Thesis: 'Statistical analysis in OHS using SPSS' (2015)"
+      ]
+    },
+    "bridge": "From surveying ancient cave paintings to orchestrating microservices — passing through music. Three worlds, one thread: the passion for building with precision, creativity, and purpose.",
+    "gallery": {
+      "cave1": "Topographic measurement",
+      "developer": "Software development",
+      "cave2": "Cave paintings"
+    }
+  },
+  "skills": {
+    "title": "Skills & Technologies",
+    "subtitle": "Full stack expertise across the entire development lifecycle",
+    "categories": {
+      "languages": "Languages & Frameworks",
+      "architecture": "Architecture & Patterns",
+      "databases": "Databases",
+      "devops": "DevOps & Cloud",
+      "testing": "Testing",
+      "ai": "AI-Augmented Development",
+      "methodologies": "Methodologies",
+      "devTools": "Development Tools",
+      "geoTools": "Geo/Surveying Tools"
+    }
+  },
+  "experience": {
+    "title": "Professional Experience",
+    "subtitle": "7+ years delivering scalable solutions across industries",
+    "jobs": {
+      "iriusrisk": {
+        "company": "IRIUSRISK",
+        "role": "Senior Full Stack Engineer",
+        "period": "Dec 2022 - May 2026",
+        "description": "Cybersecurity product company. Developed React components, developed a REST APIs, built a hierarchical RBAC permission system, and introduced AI-assisted workflows.",
+        "highlights": [
+          "Migrated frontend from Vaadin to React, eliminating a critical vendor dependency and saving support costs",
+          "Redesigned REST APIs for a fully API-driven architecture, reducing frontend development cycles by over 50%",
+          "Built a backend service with Java 17 and Spring Boot, achieving 10x faster response times and 5x fewer bugs per release",
+          "Developed hierarchical RBAC permission system with inheritance for fine-grained access control across complex organisational structures",
+          "Introduced AI-assisted development workflows using GitHub Copilot, custom AI skills, and MCP, standardising patterns across the team",
+          "Developed React-based features collaborating with Product and UX teams, translating business requirements into technical solutions"
+        ]
+      },
+      "plexus": {
+        "company": "PLEXUS (Inditex)",
+        "role": "Senior Backend Developer",
+        "period": "Jul 2021 - Dec 2022",
+        "description": "E-commerce. Developed a critical checkout microservice replacing a legacy monolith, handling thousands of concurrent users during peak sales.",
+        "highlights": [
+          "Built critical checkout microservice replacing a legacy monolith, using reactive Java 11 and Kafka for high availability",
+          "Ensured high availability for thousands of concurrent users during peak sales periods",
+          "Integrated logistics providers to support international expansion across approximately 10 new markets"
+        ]
+      },
+      "indra": {
+        "company": "INDRA (Telefónica)",
+        "role": "Senior Software Developer",
+        "period": "Mar 2018 - Jun 2021",
+        "description": "Telco. Developed Java microservices within an ecosystem of ~20 services orchestrated by BPM.",
+        "highlights": [
+          "Developed and maintained complex telecommunications systems within the TELCO 3.0 project, managing release coordination across multiple teams",
+          "Built and orchestrated business processes using Oracle BPM and BPEL, integrating with Java and Spring backend services",
+          "Optimised a CSV file processing pipeline, reducing execution time from hours/days to minutes",
+          "Built frontend interfaces using Angular and JavaScript, ensuring smooth integration with backend services"
+        ]
+      },
+      "ibermatica": {
+        "company": "IBERMATICA",
+        "role": "Software Developer",
+        "period": "Jun 2017 - Mar 2018",
+        "description": "Public sector. Full-stack development with Java, .NET, and JavaScript for BPM-based business solutions.",
+        "highlights": [
+          "Developed and modelled business processes for the INECO project using Bonita BPM",
+          "Implemented REST APIs and backend logic using Java, Groovy, and JavaScript",
+          "Full-stack delivery with .NET, C#, SQL Server, and responsive UIs with Bootstrap and jQuery"
+        ]
+      }
+    }
+  },
+  "contact": {
+    "title": "Let's Connect",
+    "subtitle": "I'm always open to new opportunities, collaborations, or just a good conversation.",
+    "email": "fdiazizq@gmail.com",
+    "location": "Almendralejo, Badajoz, Spain",
+    "cta": "Download CV"
+  },
+  "footer": {
+    "copyright": "© 2026 Francisco Javier Díaz Izquierdo. Built with React & Tailwind.",
+    "language_switch": "Español"
+  }
+}

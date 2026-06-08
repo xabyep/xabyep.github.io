@@ -1,73 +1,104 @@
-# React + TypeScript + Vite
+# javi.dev — Personal Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, bilingual portfolio website built with **React 19**, **TypeScript**, **Vite 8**, and **Tailwind CSS v4**. It showcases professional experience, skills, personal journey, and provides an easy way to get in touch.
 
-Currently, two official plugins are available:
+## ✨ Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **🌍 Bilingual (EN / ES)** — Full internationalisation with i18next; language toggle in the footer with browser auto-detection and localStorage persistence.
+- **📱 Responsive** — Mobile-first design with breakpoints for mobile, tablet, and desktop.
+- **🎨 Glassmorphism UI** — Consistent frosted-glass card design system across all sections.
+- **🔄 Scroll-Reveal Animations** — Elements fade and slide up as they enter the viewport via IntersectionObserver.
+- **📄 Downloadable CV** — One-click download from the contact section.
+- **⚡ React Compiler** — Auto-memoization enabled via `babel-plugin-react-compiler` for optimised re-renders.
 
-## React Compiler
+## 📋 Sections
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+| Section | ID | Content |
+|---------|----|---------|
+| **Hero** | `#hero` | Full-screen intro with name, title, tagline, social links, and animated background |
+| **My Story** | `#story` | Alternating timeline with personal milestones, photo gallery, and achievements |
+| **Skills** | `#skills` | Responsive grid of skill categories with technology tags |
+| **Experience** | `#experience` | Vertical timeline of professional roles with bullet-point highlights |
+| **Contact** | `#contact` | Contact info, social links, and CV download |
+| **Footer** | — | Language switcher and back-to-top button |
 
-## Expanding the ESLint configuration
+## 🛠 Tech Stack
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+| Category | Technology |
+|----------|-----------|
+| **Framework** | [React 19](https://react.dev/) |
+| **Language** | [TypeScript 6](https://www.typescriptlang.org/) |
+| **Build Tool** | [Vite 8](https://vite.dev/) with [Rolldown](https://rolldown.rs/) |
+| **Styling** | [Tailwind CSS v4](https://tailwindcss.com/) |
+| **UI Components** | [Radix UI](https://www.radix-ui.com/) primitives + [class-variance-authority](https://cva.style/) |
+| **Icons** | [Lucide React](https://lucide.dev/icons/) |
+| **i18n** | [i18next](https://www.i18next.com/) + [react-i18next](https://react.i18next.com/) |
+| **Quality** | [ESLint](https://eslint.org/) with TypeScript, React Hooks & React Refresh rules |
+| **Optimisation** | React Compiler (auto-memoization via `babel-plugin-react-compiler`) |
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+## 📁 Project Structure
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+```
+src/
+├── assets/              # Images and SVG icons
+├── components/
+│   ├── commons/         # Reusable UI (Button, Badge, Icon wrappers)
+│   ├── layout/          # NavBar
+│   └── sections/        # Page sections (hero, story, skills, experience, contact, footer)
+├── hooks/               # useScrollReveal (IntersectionObserver)
+├── i18n/                # Internationalisation config + EN/ES translation files
+├── lib/                 # Utility functions (cn())
+├── App.tsx              # Root component
+├── index.css            # Global styles, theme, animations
+└── main.tsx             # Entry point
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+## 🚀 Getting Started
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+```bash
+# Install dependencies
+npm install
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+# Start development server (with HMR)
+npm run dev
+
+# Type-check and build for production
+npm run build
+
+# Preview the production build
+npm run preview
+
+# Run linter
+npm run lint
 ```
+
+### Prerequisites
+
+- **Node.js** >= 18
+- **npm** >= 9
+
+## 🌐 Internationalisation
+
+The portfolio supports **English** (default) and **Spanish**.
+
+- Translations are in `src/i18n/en.json` and `src/i18n/es.json`.
+- Language is auto-detected from `localStorage` → browser language.
+- Toggle manually via the footer switcher.
+
+## 🎨 Design System
+
+Built with a custom Tailwind CSS v4 theme defined in `index.css`:
+
+| Token | Value |
+|-------|-------|
+| `brand-*` | Purple scale (`#8b5cf6` base) |
+| Accent | Amber (`#f59e0b`) |
+| Font | Inter (sans), JetBrains Mono (mono) |
+| Card style | Glassmorphism (`bg-gray-900/60 backdrop-blur-md`) |
+| Animations | `fade-in`, `slide-up`, `drift`, `float`, `glow-pulse` |
+
+## 📄 License
+
+This project is **personal** — the code is public for demonstration purposes.
+
+Built with ❤️ by Javier Díaz.
