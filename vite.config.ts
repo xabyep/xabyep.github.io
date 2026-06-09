@@ -9,6 +9,5 @@ export default defineConfig({
     tailwindcss(),
     react(),
     babel({ presets: [reactCompilerPreset()] })
-  ],
-  base: '/my-portfolio/'
+  ]
 })
