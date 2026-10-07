@@ -4,6 +4,7 @@ import type { Job } from './model/Job'
 import { JobCard } from './components/JobCard'
 
 const jobs: Job[] = [
+  { key: 'alvatross' },
   { key: 'iriusrisk' },
   { key: 'plexus' },
   { key: 'indra' },

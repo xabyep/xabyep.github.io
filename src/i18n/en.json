@@ -8,7 +8,7 @@
   },
   "hero": {
     "greeting": "Hi, I'm",
-    "title": "Senior Full Stack Engineer",
+    "title": "Senior Full Stack Engineer | Tech Lead",
     "subtitle": "From surveying land to orchestrating code",
     "cta_story": "Explore My Story",
     "cta_contact": "Get In Touch"
@@ -32,7 +32,7 @@
       "developer": {
         "title": "Full Stack Engineer",
         "period": "2017 - Present",
-        "description": "Began my software journey at Ibermática, moving from Junior to Senior roles across Indra (Telefónica), Plexus (Inditex), and IriusRisk (Cybersecurity). Built scalable microservices, enhanced user experience, structured complex RBAC permissions, and now leveraging AI to accelerate development.",
+        "description": "Began my software journey at Ibermática, moving from Junior to Senior roles across Indra (Telefónica), Plexus (Inditex) and IriusRisk (Cybersecurity), and now leading architecture as Tech Lead at Alvatross (Telecom OSS). Built scalable microservices, enhanced user experience, structured complex RBAC permissions, and now drive delivery with AI-augmented workflows.",
         "lesson": "Architecture, leadership, and constant learning"
       }
     },
@@ -67,8 +67,22 @@
   },
   "experience": {
     "title": "Professional Experience",
-    "subtitle": "7+ years delivering scalable solutions across industries",
+    "subtitle": "9+ years delivering scalable solutions across industries",
     "jobs": {
+      "alvatross": {
+        "company": "ALVATROSS (Telxius)",
+        "role": "Tech Lead",
+        "period": "May 2026 - Present",
+        "description": "Telecom OSS product company. Led the greenfield design and delivery of a warehouse management module for Telxius (Telefónica), taking 2 event-driven microservices from concept to production.",
+        "highlights": [
+          "Architected 2 hexagonal, event-driven microservices using DDD, Java 21 and Spring Boot with virtual threads",
+          "Designed the SAP, SharePoint and OCR integration layer, including a parsing pipeline scaling to orders with hundreds of line items",
+          "Designed the REST API consumed by the frontend and the SAML authentication integration with Telxius",
+          "Mentored a team of 5 through code reviews, pair programming, 1:1s and internal training on AI tooling",
+          "Owned ticket creation, refinement and estimation across backend and frontend, partnering with Product Owners on technical solutions",
+          "Containerised services with Docker and deployed them on Kubernetes using ArgoCD GitOps pipelines for environment parity"
+        ]
+      },
       "iriusrisk": {
         "company": "IRIUSRISK",
         "role": "Senior Full Stack Engineer",

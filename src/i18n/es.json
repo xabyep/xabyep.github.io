@@ -8,7 +8,7 @@
   },
   "hero": {
     "greeting": "Hola, soy",
-    "title": "Senior Full Stack Engineer",
+    "title": "Senior Full Stack Engineer | Tech Lead",
     "subtitle": "De medir el terreno a orquestar código",
     "cta_story": "Descubre Mi Historia",
     "cta_contact": "Contáctame"
@@ -32,7 +32,7 @@
       "developer": {
         "title": "Ingeniero Full Stack",
         "period": "2017 - Presente",
-        "description": "Empecé en Ibermática y crecí hasta roles Senior en Indra (Telefónica), Plexus (Inditex) e IriusRisk (Ciberseguridad). Desarrollé microservicios escalables, optimicé la experiencia de usuario, implementé complejos sistemas de permisos RBAC y ahora potencio el desarrollo con IA.",
+        "description": "Empecé en Ibermática y crecí hasta roles Senior en Indra (Telefónica), Plexus (Inditex) e IriusRisk (Ciberseguridad), y actualmente lidero la arquitectura como Tech Lead en Alvatross (Telecom OSS). Desarrollé microservicios escalables, mejoré la experiencia de usuario, implementé complejos sistemas de permisos RBAC y ahora impulso la entrega con flujos de trabajo asistidos por IA.",
         "lesson": "Arquitectura, liderazgo y aprendizaje continuo"
       }
     },
@@ -67,8 +67,22 @@
   },
   "experience": {
     "title": "Experiencia Profesional",
-    "subtitle": "Más de 7 años ofreciendo soluciones escalables en diversas industrias",
+    "subtitle": "Más de 9 años ofreciendo soluciones escalables en diversas industrias",
     "jobs": {
+      "alvatross": {
+        "company": "ALVATROSS (Telxius)",
+        "role": "Tech Lead",
+        "period": "May 2026 - Actualidad",
+        "description": "Empresa de producto OSS de telecomunicaciones. Lideré el diseño y la entrega desde cero de un módulo de gestión de almacenes para Telxius (Telefónica), llevando 2 microservicios orientados a eventos del concepto a producción.",
+        "highlights": [
+          "Diseñé la arquitectura de 2 microservicios hexagonales orientados a eventos con DDD, Java 21 y Spring Boot con virtual threads",
+          "Diseñé la capa de integración con SAP, SharePoint y un motor OCR, con un pipeline de parsing escalado a pedidos con cientos de líneas",
+          "Diseñé la API REST que consume el frontend y la integración de autenticación SAML con Telxius",
+          "Mentoricé a un equipo de 5 con code reviews, pair programming, 1:1s y formación interna en herramientas de IA",
+          "Llevé la creación, el refinamiento y la estimación de tickets en backend y frontend, creando junto a los Product Owners las soluciones técnicas",
+          "Containericé los servicios con Docker y los desplegué en Kubernetes con pipelines GitOps de ArgoCD para garantizar la paridad entre entornos"
+        ]
+      },
       "iriusrisk": {
         "company": "IRIUSRISK",
         "role": "Senior Full Stack Engineer",
@@ -87,7 +101,7 @@
         "company": "PLEXUS (Inditex)",
         "role": "Senior Backend Developer",
         "period": "Jul 2021 - Dic 2022",
-        "description": "E-commerce. Dessarrollé un microservicio crítico de checkout reemplazando un monolito legacy, manejando miles de usuarios concurrentes en picos de ventas.",
+        "description": "E-commerce. Desarrollé un microservicio crítico de checkout reemplazando un monolito legacy, manejando miles de usuarios concurrentes en picos de ventas.",
         "highlights": [
           "Construí microservicio crítico de checkout reemplazando un monolito legacy, usando Java 11 reactivo y Kafka para alta disponibilidad",
           "Aseguré alta disponibilidad para miles de usuarios concurrentes en picos de ventas",
